@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-02T17:42:05.031Z",
+  "generatedAt": "2026-12-03T21:40:40.810Z",
   "generatedTime": {
-    "raw": "2026-12-02T17:42:05.031Z",
-    "iso": "2026-12-02T17:42:05.031Z",
-    "usEastern": "2026-12-02 12:42:05",
-    "china": "2026-12-03 01:42:05"
+    "raw": "2026-12-03T21:40:40.810Z",
+    "iso": "2026-12-03T21:40:40.810Z",
+    "usEastern": "2026-12-03 16:40:40",
+    "china": "2026-12-04 05:40:40"
   },
   "sources": {
     "vixCsv": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
@@ -23,91 +23,91 @@
   },
   "metrics": {
     "vix": {
-      "value": 19.26,
+      "value": 18.38,
       "time": {
-        "raw": "12/01/2026 16:00:00",
-        "iso": "2026-12-02T17:42:06.020Z",
-        "usEastern": "2026-12-02 12:42:06",
-        "china": "2026-12-03 01:42:06"
+        "raw": "12/02/2026 16:00:00",
+        "iso": "2026-12-03T21:40:41.495Z",
+        "usEastern": "2026-12-03 16:40:41",
+        "china": "2026-12-04 05:40:41"
       },
       "status": "正常",
       "action": "正常波动区间，按计划定投。"
     },
     "vxn": {
-      "value": 26.98,
+      "value": 26.46,
       "time": {
-        "raw": "2026-12-02T17:42:06.020Z",
-        "iso": "2026-12-02T17:42:06.020Z",
-        "usEastern": "2026-12-02 12:42:06",
-        "china": "2026-12-03 01:42:06"
+        "raw": "2026-12-03T21:40:41.237Z",
+        "iso": "2026-12-03T21:40:41.237Z",
+        "usEastern": "2026-12-03 16:40:41",
+        "china": "2026-12-04 05:40:41"
       },
       "status": "谨慎",
       "action": "纳指波动偏高，按计划分批，不要一次性重仓。"
     },
     "fearGreed": {
-      "value": 32.4,
+      "value": 47.1714285714286,
       "time": {
-        "raw": "2026-12-02T17:42:05.031Z",
-        "iso": "2026-12-02T17:42:05.031Z",
-        "usEastern": "2026-12-02 12:42:05",
-        "china": "2026-12-03 01:42:05"
+        "raw": "2026-12-03T21:40:40.810Z",
+        "iso": "2026-12-03T21:40:40.810Z",
+        "usEastern": "2026-12-03 16:40:40",
+        "china": "2026-12-04 05:40:40"
       },
-      "status": "恐惧",
-      "action": "可正常或略加定投。"
+      "status": "中性",
+      "action": "正常定投。"
     },
     "qqq": {
-      "close": 668.24,
-      "netChange": -1.77,
-      "percentageChange": -0.26,
-      "deltaIndicator": "down",
-      "bid": 668.22,
-      "ask": 668.24,
-      "volume": 19453448.856612,
-      "previousClose": 670.01,
-      "dayRange": "N/A",
+      "close": 672.55,
+      "netChange": 0.44,
+      "percentageChange": 0.07,
+      "deltaIndicator": "up",
+      "bid": 672.52,
+      "ask": 672.57,
+      "volume": 37871545.155467,
+      "previousClose": 666.26,
+      "dayRange": "$675.47/$663.42",
       "time": {
-        "raw": "Dec 2, 2026 12:42 PM ET",
-        "iso": "2026-12-02T17:42:00.000Z",
-        "usEastern": "2026-12-02 12:42:00",
-        "china": "2026-12-03 01:42:00"
+        "raw": "Dec 3, 2026 4:40 PM ET",
+        "iso": "2026-12-03T21:40:00.000Z",
+        "usEastern": "2026-12-03 16:40:00",
+        "china": "2026-12-04 05:40:00"
       },
       "high52w": 762.86,
       "allTimeHigh": 762.86,
-      "drawdown52wPct": -12.403324332118604,
-      "drawdownAllTimePct": -12.403324332118604,
+      "drawdown52wPct": -11.838345174737185,
+      "drawdownAllTimePct": -11.838345174737185,
       "drawdownStatus": "积极",
       "drawdownAction": "定投金额 × 2。",
       "allTimeDrawdownStatus": "积极",
       "allTimeDrawdownAction": "定投金额 × 2。"
     },
     "ndx": {
-      "value": 27450.78,
-      "netChange": -72.99,
-      "percentageChange": -0.27,
-      "deltaIndicator": "down",
-      "previousClose": 27523.77,
-      "dayRange": "27,202.12 - 27,511.23",
+      "value": 27610.99,
+      "netChange": 243.43,
+      "percentageChange": 0.89,
+      "deltaIndicator": "up",
+      "previousClose": 27367.56,
+      "dayRange": "27,260.34 - 27,747.08",
       "time": {
-        "raw": "Dec 2, 2026 12:40 PM ET",
-        "iso": "2026-12-02T17:40:00.000Z",
-        "usEastern": "2026-12-02 12:40:00",
-        "china": "2026-12-03 01:40:00"
+        "raw": "Dec 3, 2026",
+        "iso": "2026-12-03T21:40:41.199Z",
+        "usEastern": "2026-12-03 16:40:41",
+        "china": "2026-12-04 05:40:41"
       }
     },
     "valuation": {
       "primary": {
-        "value": 25.96,
+        "value": 25.69,
         "source": "StockAnalysis QQQ",
         "type": "TTM / trailing，非前瞻",
         "forwardLooking": false,
         "time": {
-          "raw": "2026-12-02T17:42:05.305Z",
-          "iso": "2026-12-02T17:42:05.305Z",
-          "usEastern": "2026-12-02 12:42:05",
-          "china": "2026-12-03 01:42:05"
+          "raw": "2026-12-03T21:40:41.403Z",
+          "iso": "2026-12-03T21:40:41.403Z",
+          "usEastern": "2026-12-03 16:40:41",
+          "china": "2026-12-04 05:40:41"
         }
       },
-      "percentileEstimate": 37,
+      "percentileEstimate": 36,
       "percentileMethod": "估算分位：使用常见纳指/QQQ TTM PE 阈值锚点插值（20≈10%、28≈50%、35≈80%、38≈90%、42≈96%），不是官方精确历史序列。若需要精确历史百分位，建议接 YCharts/Koyfin/FactSet/Wind 等付费历史数据。",
       "status": "积极",
       "action": "TTM PE 接近或低于常见中枢，可结合回撤规则提高定投。",
@@ -118,7 +118,7 @@
           "metric": "PE Ratio",
           "type": "TTM / trailing，非前瞻",
           "automated": true,
-          "value": 25.96,
+          "value": 25.69,
           "status": "自动抓取成功"
         },
         {
@@ -149,10 +149,10 @@
     "action": "正常定投",
     "summary": "当前未触发明显恐慌或过热组合信号，按既定月定投计划执行。",
     "reasons": [
-      "QQQ 当前价 668.24，52周回撤 -12.40%，对应动作：定投金额 × 2。",
-      "VIX 19.26：正常波动区间，按计划定投。",
-      "Fear & Greed 32：可正常或略加定投。",
-      "QQQ PE 25.96（TTM / trailing，非前瞻），估算历史分位 37%：TTM PE 接近或低于常见中枢，可结合回撤规则提高定投。"
+      "QQQ 当前价 672.55，52周回撤 -11.84%，对应动作：定投金额 × 2。",
+      "VIX 18.38：正常波动区间，按计划定投。",
+      "Fear & Greed 47：正常定投。",
+      "QQQ PE 25.69（TTM / trailing，非前瞻），估算历史分位 36%：TTM PE 接近或低于常见中枢，可结合回撤规则提高定投。"
     ]
   }
 }
